@@ -1,7 +1,7 @@
 ***
 
 # <div align="center">Техническое задание.</div>
-# <div align="center">"Алфавит".</div>
+# <div align="center">"Алфавит"</div>
 ## <div align="center">I.Функционал работы. </div>
 
 ***
